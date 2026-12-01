@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Xcode — datos de usuario y de compilación
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Claude Code — configuración local de permisos (no compartir)
+.claude/settings.local.json
+
+# Archivos .apkg: el mazo personal no se sube, y los de prueba sintéticos
+# se regeneran solos con Tests/generar_apkg.py al correr las pruebas.
+*.apkg
+TestData/noesapkg.bin
